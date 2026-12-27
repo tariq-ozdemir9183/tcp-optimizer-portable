@@ -62,3 +62,4 @@ I run one final benchmark, note the before and after figures, and export the set
 TCP Optimizer Portable is a third-party utility, not affiliated with Microsoft. Windows is a trademark of Microsoft Corporation. Settings, defaults and benchmark behavior can differ between product versions and Windows builds; always verify against the version you have.
 
 <!-- m:8382588e64 -->
+
